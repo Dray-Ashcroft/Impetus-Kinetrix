@@ -231,6 +231,7 @@ Models were simplified and resized; creators keep ownership under their licences
 
 | Release | Title | Date |
 |:--|:--|:--|
+| RC III | Experience Lambhorgini | 26 Nov 2026 |
 | RC II | 3D Revamp | 14 Nov 2026 |
 | RC I | Initial Release (QronoX Kinetrix) | — |
 
