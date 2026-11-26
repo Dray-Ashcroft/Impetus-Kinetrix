@@ -89,6 +89,16 @@ The graph shows the physics as it happens: steeper when faster, flat when stoppe
       <br><sub><b>10 · Ghost Trip</b></sub>
     </td>
   </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src="assets/screenshots/11-full-throttle.jpg" alt="Driver view at full throttle, 137 km/h on the LED dash and a steep graph" width="100%">
+      <br><sub><b>11 · Full Throttle</b></sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="assets/screenshots/12-overtaking.jpg" alt="Lamborghini pulling away as the slow car changes lane; the graph curves upward" width="100%">
+      <br><sub><b>12 · Overtaking</b></sub>
+    </td>
+  </tr>
 </table>
 
 </details>
